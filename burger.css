@@ -1,0 +1,234 @@
+*{
+    margin: 0%;
+    padding: 0;
+    box-sizing: border-box;
+}
+.max-with{
+    max-width: 3500px;
+    margin: auto;
+}
+body{
+  align-items: center;
+  background-color: rgb(0, 0, 0);
+  color: white;
+}
+.tmenyu a{
+    text-decoration: none;
+    color: yellow;
+}
+.tmenyu ul{
+ display: flex;
+ gap: 50px;
+ list-style: none;
+ 
+
+}
+.tmenyu button {
+    padding: 10px;
+    width: 150px;
+    background: linear-gradient(to left, rgb(212, 202, 127), rgb(238, 227, 71), rgb(212, 255, 0) );
+    outline: none;
+    border: none;
+    color: rgb(0, 0, 0);
+    font-size: 18px;
+}
+.h1{
+    font-size: 35px;
+    height: 60px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  
+}
+.tmenyu{
+    height: 60px;
+    font-size: 25px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+.yui{
+    width: 50%;
+    height: 91vh;
+    border-radius: 20%;
+}
+.rasm{
+    display: flex;
+    margin: 15px;
+}
+
+
+/* foter yani tagi */
+.footer {
+  background: #111;
+  color: #fff;
+  padding: 60px 80px 20px;
+}
+
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer-col {
+  min-width: 160px;
+}
+
+.logo-col img {
+  width: 140px;
+  margin: 10px 0;
+}
+
+.logo {
+  font-size: 36px;
+  margin-bottom: 20px;
+}
+
+.footer-col h4 {
+  font-size: 16px;
+  margin-bottom: 15px;
+}
+
+.footer-col ul {
+  list-style: none;
+}
+
+.footer-col ul li {
+  font-size: 14px;
+  margin-bottom: 10px;
+  color: #ddd;
+  cursor: pointer;
+}
+
+.footer-col ul li:hover {
+  color: #fff;
+}
+
+.footer-bottom {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #333;
+  text-align: right;
+  font-size: 14px;
+  color: #aaa;
+}
+/* menyu qismi */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #2b2b2b;
+  border-radius: 16px;
+  overflow: hidden;
+  position: relative;
+  color: #fff;
+  margin: 15px;
+}
+
+.card img {
+  width: 100%;
+  height: 145px;
+  object-fit: cover;
+}
+
+.time {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: rgba(0,0,0,0.7);
+  padding: 6px 10px;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.card-body {
+  padding: 15px;
+}
+
+.card-body h3 {
+  font-size: 16px;
+  margin-bottom: 6px;
+}
+
+.card-body p {
+  font-size: 13px;
+  color: #bdbdbd;
+  margin-bottom: 12px;
+}
+
+.info {
+  display: flex;
+  justify-content: space-between;
+  font-size: 13px;
+  color: #d1d1d1;
+}
+/* cantact */
+.contact-wrapper {
+    width: 80%;
+  background-image: url(image.png);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 10px 15px rgb(238, 255, 0);
+  margin-top: 120px;
+  margin: 100px 20px 250px 170px ;
+}
+
+.contact-wrapper h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  margin-bottom: 15px;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+}
+
+.contact-form input:read-only {
+  background: #ffffff;
+  color: #000000;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 90px;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #667eea;
+  color: #fff;
+  font-size: 16px;
+}
+/* lokatsiya */
+.location {
+  padding: 40px;
+  text-align: center;
+  width: 100%;
+}
+
+.location h2 {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.location iframe {
+  border-radius: 15px;
+}
+
+    
